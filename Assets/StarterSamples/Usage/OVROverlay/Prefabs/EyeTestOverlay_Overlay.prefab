@@ -123,6 +123,11 @@ PrefabInstance:
       propertyPath: rectTransform
       value: 
       objectReference: {fileID: 9081919334022878140}
+    - target: {fileID: 5318368841867351442, guid: 40972f9f6b18b0f49b230bdabb13cb0e,
+        type: 3}
+      propertyPath: compositionMode
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6050821816060910756, guid: 40972f9f6b18b0f49b230bdabb13cb0e,
         type: 3}
       propertyPath: m_IsActive
@@ -167,11 +172,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4294967295
-      objectReference: {fileID: 0}
-    - target: {fileID: 6889266598906936165, guid: 40972f9f6b18b0f49b230bdabb13cb0e,
-        type: 3}
-      propertyPath: m_RootOrder
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6889266598906936165, guid: 40972f9f6b18b0f49b230bdabb13cb0e,
         type: 3}

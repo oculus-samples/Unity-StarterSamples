@@ -34,6 +34,16 @@ public class EnableDisablePassthroughController : MonoBehaviour
     {
         OVRManager.eyeFovPremultipliedAlphaModeEnabled = false;
         _material = passthroughRenderer.material;
+
+        bool startsInMr = OVRManager.instance.isInsightPassthroughEnabled;
+        lastTransitionRequested = startsInMr
+            ? PassthroughTransitionType.VrToMr
+            : PassthroughTransitionType.MrToVr;
+        passthroughRenderer.enabled = startsInMr;
+        if (!startsInMr)
+        {
+            _material.SetFloat(InvertedAlpha, 0f);
+        }
     }
 
     private void Update()

@@ -18,4 +18,5 @@ MonoBehaviour:
     type: 3}
   MaxSimultaneousCanvases: 8
   CanvasRenderLayer: 31
-  CanvasLayer: 9
+  HiddenCanvasLayer: 9
+  FlipOverlayCanvasY: 0

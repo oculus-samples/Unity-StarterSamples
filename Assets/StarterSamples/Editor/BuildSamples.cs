@@ -76,7 +76,7 @@ partial class OculusBuildSamples
         return Path.Combine(GetSamplesRootPath(), internalPath);
     }
 
-    [MenuItem("Meta/Samples/Build Starter Scene")]
+    [MenuItem("Window/Meta/Samples/Build Starter Scene")]
     static void BuildStartScene()
     {
         InitializeBuild("startscene", "Meta XR SDK Starter Samples");

@@ -24,7 +24,7 @@ class MetaAnchorEditorMenu : Editor
         base.OnInspectorGUI();
     }
 
-    const string MenuItemPath = "Meta/Samples/Clear Anchor UUIDs";
+    const string MenuItemPath = "Window/Meta/Samples/Clear Anchor UUIDs";
 
     [MenuItem(MenuItemPath, isValidateFunction: false)]
     static void ClearAnchorUuids()

@@ -62,7 +62,7 @@ public class AndroidVideoEditorUtil
         }
     }
 
-    [MenuItem("Meta/Samples/Video/Enable Native Android Video Player")]
+    [MenuItem("Window/Meta/Samples/Video/Enable Native Android Video Player")]
     public static void EnableNativeVideoPlayer()
     {
         // Enable video plugins
@@ -113,7 +113,7 @@ public class AndroidVideoEditorUtil
         }
     }
 
-    [MenuItem("Meta/Samples/Video/Disable Native Android Video Player")]
+    [MenuItem("Window/Meta/Samples/Video/Disable Native Android Video Player")]
     public static void DisableNativeVideoPlayer()
     {
         // Disable video plugins

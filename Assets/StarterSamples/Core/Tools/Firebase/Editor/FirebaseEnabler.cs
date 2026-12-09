@@ -8,7 +8,7 @@ public class FirebaseEnabler
 {
     private static readonly string FirebaseBuildDefinition = "OVR_SAMPLES_ENABLE_FIREBASE";
 
-    [MenuItem("Meta/Samples/Firebase/Enable Firebase Sample")]
+    [MenuItem("Window/Meta/Samples/Firebase/Enable Firebase Sample")]
     public static void EnableFirebaseSample()
     {
         var defineString = PlayerSettings.GetScriptingDefineSymbolsForGroup(BuildTargetGroup.Android);
@@ -16,7 +16,7 @@ public class FirebaseEnabler
             $"{defineString};{FirebaseBuildDefinition}");
     }
 
-    [MenuItem("Meta/Samples/Firebase/Disable Firebase Sample")]
+    [MenuItem("Window/Meta/Samples/Firebase/Disable Firebase Sample")]
     public static void DisableFirebaseSample()
     {
         var defineString = PlayerSettings.GetScriptingDefineSymbolsForGroup(BuildTargetGroup.Android);
